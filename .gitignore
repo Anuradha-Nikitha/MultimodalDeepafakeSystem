@@ -25,11 +25,7 @@ Thumbs.db
 
 # Large project assets (keep out of GitHub)
 datasets/
-demo_media/
-models/*.pth
-models/*.pt
-models/*.ckpt
-*.h5
+
 *.onnx
 
 # Streamlit temp uploads
